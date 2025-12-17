@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 24</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-link {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      text-decoration: none;
+      font-size: 1.3em;
+      display: inline-block;
+      margin-top: 5px;
+      color: #CD212A;
+      transition: transform 0.2s;
+    }
+    .audio-link:hover {
+        transform: scale(1.2);
+    }
+    .audio-link:focus {
+        outline: none;
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 Aula 24: Uma Consulta no Médico 🇮🇹<br>(Una Visita Medica)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao!</em> Na aula de hoje, vamos abordar um tema muito importante e prático: a saúde. Saber como descrever sintomas e interagir com um médico ou farmacêutico é uma habilidade essencial para quem vive na Itália. Vamos aprender o vocabulário básico do <strong>corpo humano</strong> e de algumas doenças comuns. Gramaticalmente, focaremos no <strong>Imperativo Formal (Lei)</strong>, a forma verbal usada para dar instruções de maneira educada a pessoas que não conhecemos bem, como um médico. Ao final desta aula, você se sentirá mais seguro para lidar com situações de saúde. <em>Spero che tu stia bene, iniziamo!</em> (Espero que você esteja bem, vamos começar!)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: Saúde e Doenças</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>La salute</strong> <button class="audio-link" onclick="playAudio('La salute')">🔊</button></td>
+    <td>A saúde<br><span class="ipa">/la saˈlu.te/</span><br><span class="pronuncia-guia">(La sa-LÚ-te)</span></td>
+    <td><strong>Il dolore</strong> <button class="audio-link" onclick="playAudio('Il dolore')">🔊</button></td>
+    <td>A dor<br><span class="ipa">/il doˈlo.re/</span><br><span class="pronuncia-guia">(Il do-LÔ-re)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il medico / Il dottore</strong> <button class="audio-link" onclick="playAudio('Il medico. Il dottore')">🔊</button></td>
+    <td>O médico<br><span class="ipa">/il ˈmɛ.di.ko/</span><br><span class="pronuncia-guia">(Il MÉ-di-co)</span></td>
+    <td><strong>La febbre</strong> <button class="audio-link" onclick="playAudio('La febbre')">🔊</button></td>
+    <td>A febre<br><span class="ipa">/la ˈfɛb.bre/</span><br><span class="pronuncia-guia">(La FÉB-bre)</span></td>
+  </tr>
+  <tr>
+    <td><strong>L'ospedale</strong> <button class="audio-link" onclick="playAudio('L\'ospedale')">🔊</button></td>
+    <td>O hospital<br><span class="ipa">/lo.speˈda.le/</span><br><span class="pronuncia-guia">(Los-pe-DÁ-le)</span></td>
+    <td><strong>La tosse</strong> <button class="audio-link" onclick="playAudio('La tosse')">🔊</button></td>
+    <td>A tosse<br><span class="ipa">/la ˈtos.se/</span><br><span class="pronuncia-guia">(La TÓS-se)</span></td>
+  </tr>
+    <tr>
+    <td><strong>La farmacia</strong> <button class="audio-link" onclick="playAudio('La farmacia')">🔊</button></td>
+    <td>A farmácia<br><span class="ipa">/la far.maˈtʃi.a/</span><br><span class="pronuncia-guia">(La far-ma-TCHÍ-a)</span></td>
+    <td><strong>Il raffreddore</strong> <button class="audio-link" onclick="playAudio('Il raffreddore')">🔊</button></td>
+    <td>O resfriado<br><span class="ipa">/il raf.fredˈdo.re/</span><br><span class="pronuncia-guia">(Il raf-fred-DÔ-re)</span></td>
+  </tr>
+  <tr>
+    <td><strong>La visita (medica)</strong> <button class="audio-link" onclick="playAudio('La visita medica')">🔊</button></td>
+    <td>A consulta (médica)<br><span class="ipa">/la ˈvi.zi.ta/</span><br><span class="pronuncia-guia">(La VÍ-zi-ta)</span></td>
+    <td><strong>L'influenza</strong> <button class="audio-link" onclick="playAudio('L\'influenza')">🔊</button></td>
+    <td>A gripe<br><span class="ipa">/lin.fluˈɛn.tsa/</span><br><span class="pronuncia-guia">(Lin-flu-ÊN-tsa)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Il sintomo</strong> <button class="audio-link" onclick="playAudio('Il sintomo')">🔊</button></td>
+    <td>O sintoma<br><span class="ipa">/il ˈsin.to.mo/</span><br><span class="pronuncia-guia">(Il SÍN-to-mo)</span></td>
+    <td><strong>La ricetta</strong> <button class="audio-link" onclick="playAudio('La ricetta')">🔊</button></td>
+    <td>A receita médica<br><span class="ipa">/la riˈtʃɛt.ta/</span><br><span class="pronuncia-guia">(La ri-TCHÉT-ta)</span></td>
+  </tr>
+   <tr>
+    <td><strong>La malattia</strong> <button class="audio-link" onclick="playAudio('La malattia')">🔊</button></td>
+    <td>A doença<br><span class="ipa">/la ma.latˈti.a/</span><br><span class="pronuncia-guia">(La ma-lat-TÍ-a)</span></td>
+    <td><strong>La medicina / Il farmaco</strong> <button class="audio-link" onclick="playAudio('La medicina. Il farmaco')">🔊</button></td>
+    <td>O remédio<br><span class="ipa">/la me.diˈtʃi.na/</span><br><span class="pronuncia-guia">(La me-di-TCHÍ-na)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Stare male / bene</strong> <button class="audio-link" onclick="playAudio('Stare male. Stare bene')">🔊</button></td>
+    <td>Estar mal / bem<br><span class="ipa">/ˈsta.re ˈma.le/</span><br><span class="pronuncia-guia">(STÁ-re MÁ-le)</span></td>
+    <td><strong>La pastiglia</strong> <button class="audio-link" onclick="playAudio('La pastiglia')">🔊</button></td>
+    <td>O comprimido<br><span class="ipa">/la paˈstiʎ.ʎa/</span><br><span class="pronuncia-guia">(La pa-STÍ-lha)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Avere mal di...</strong> <button class="audio-link" onclick="playAudio('Avere mal di')">🔊</button></td>
+    <td>Ter dor de...<br><span class="ipa">/aˈve.re mal di/</span><br><span class="pronuncia-guia">(A-VÊ-re mal di)</span></td>
+    <td><strong>Lo sciroppo</strong> <button class="audio-link" onclick="playAudio('Lo sciroppo')">🔊</button></td>
+    <td>O xarope<br><span class="ipa">/lo ʃiˈrɔp.po/</span><br><span class="pronuncia-guia">(Lo shi-RÓP-po)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Guarire</strong> <button class="audio-link" onclick="playAudio('Guarire')">🔊</button></td>
+    <td>Curar, Sarar<br><span class="ipa">/ɡwaˈri.re/</span><br><span class="pronuncia-guia">(Gua-RÍ-re)</span></td>
+    <td><strong>L'ambulanza</strong> <button class="audio-link" onclick="playAudio('L\'ambulanza')">🔊</button></td>
+    <td>A ambulância<br><span class="ipa">/lam.buˈlan.tsa/</span><br><span class="pronuncia-guia">(Lam-bu-LÁN-tsa)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial</h2>
+<div class="nota-gramatical">
+  <h4>💡 Il Vocabolario del Corpo Umano</h4>
+  <p>Conhecer as partes do corpo é fundamental para explicar seus sintomas. Aqui estão algumas das principais:</p>
+  <table>
+      <tr><td><strong>La testa</strong> (a cabeça)</td><td><strong>Il braccio</strong> (o braço) / le braccia (os braços)</td></tr>
+      <tr><td><strong>I capelli</strong> (os cabelos)</td><td><strong>La mano</strong> (a mão) / le mani (as mãos)</td></tr>
+      <tr><td><strong>L'occhio</strong> (o olho)</td><td><strong>Il dito</strong> (o dedo) / le dita (os dedos)</td></tr>
+      <tr><td><strong>Il naso</strong> (o nariz)</td><td><strong>La gamba</strong> (a perna) / le gambe (as pernas)</td></tr>
+      <tr><td><strong>La bocca</strong> (a boca)</td><td><strong>Il ginocchio</strong> (o joelho) / le ginocchia (os joelhos)</td></tr>
+      <tr><td><strong>L'orecchio</strong> (a orelha)</td><td><strong>Il piede</strong> (o pé) / i piedi (os pés)</td></tr>
+      <tr><td><strong>La gola</strong> (a garganta)</td><td><strong>La schiena</strong> (as costas)</td></tr>
+      <tr><td><strong>Il petto</strong> (o peito)</td><td><strong>Lo stomaco</strong> (o estômago)</td></tr>
+  </table>
+  <p><strong>Atenção:</strong> Note que algumas partes do corpo têm plurais irregulares (<em>il braccio -> le braccia</em>). Isso acontece com palavras que eram neutras em latim.</p>
+</div>
+
+<div class="nota-gramatical">
+    <h4>💡 L'Imperativo Formale (Lei)</h4>
+    <p>Na aula 18, aprendemos o imperativo informal (tu). Para falar com um médico, um farmacêutico ou qualquer pessoa que não conhecemos bem, usamos o <strong>Imperativo Formal</strong>, que corresponde à forma "Lei" (o/a senhor/a).</p>
+    <h4>Formação do Imperativo Formal Afirmativo</h4>
+    <p>A regra é bastante direta: a forma do Imperativo Formal é idêntica à 3ª pessoa do singular do <strong>Presente do Subjuntivo</strong>. Como ainda não estudamos esse modo, por enquanto podemos memorizar a regra de formação:</p>
+    <table>
+        <tr><th>Terminação</th><th>Regra de Formação</th><th>Infinitivo</th><th>Imperativo (Lei)</th></tr>
+        <tr><td>Verbos em <strong>-ARE</strong></td><td>A terminação vira <strong>-i</strong>.</td><td>parl<strong>are</strong></td><td>Parl<strong>i</strong>! <button class="audio-link" onclick="playAudio('Parli!')">🔊</button> (Fale!)</td></tr>
+        <tr><td>Verbos em <strong>-ERE</strong></td><td>A terminação vira <strong>-a</strong>.</td><td>prend<strong>ere</strong></td><td>Prend<strong>a</strong>! <button class="audio-link" onclick="playAudio('Prenda!')">🔊</button> (Pegue!)</td></tr>
+        <tr><td>Verbos em <strong>-IRE</strong></td><td>A terminação vira <strong>-a</strong>.</td><td>apr<strong>ire</strong></td><td>Apr<strong>a</strong>! <button class="audio-link" onclick="playAudio('Apra!')">🔊</button> (Abra!)</td></tr>
+    </table>
+    
+    <h4>Formação do Imperativo Formal Negativo</h4>
+    <p>A forma negativa é muito simples: <strong>NON + a forma afirmativa do imperativo</strong>.</p>
+    <ul>
+        <li><strong>Non parli</strong> così veloce, dottore. <button class="audio-link" onclick="playAudio('Non parli così veloce, dottore.')">🔊</button> (Não fale tão rápido, doutor.)</li>
+        <li><strong>Non prenda</strong> questa medicina a stomaco vuoto. <button class="audio-link" onclick="playAudio('Non prenda questa medicina a stomaco vuoto.')">🔊</button> (Não tome este remédio com o estômago vazio.)</li>
+    </ul>
+
+    <h4>Verbos Irregulares no Imperativo Formal</h4>
+     <table>
+        <tr><th>Infinitivo</th><th>Imperativo (Lei) + 🔊</th><th>Infinitivo</th><th>Imperativo (Lei) + 🔊</th></tr>
+        <tr><td><strong>essere</strong></td><td><strong>sia</strong> <button class="audio-link" onclick="playAudio('sia')">🔊</button></td><td><strong>stare</strong></td><td><strong>stia</strong> <button class="audio-link" onclick="playAudio('stia')">🔊</button></td></tr>
+        <tr><td><strong>avere</strong></td><td><strong>abbia</strong> <button class="audio-link" onclick="playAudio('abbia')">🔊</button></td><td><strong>andare</strong></td><td><strong>vada</strong> <button class="audio-link" onclick="playAudio('vada')">🔊</button></td></tr>
+        <tr><td><strong>dare</strong></td><td><strong>dia</strong> <button class="audio-link" onclick="playAudio('dia')">🔊</button></td><td><strong>sapere</strong></td><td><strong>sappia</strong> <button class="audio-link" onclick="playAudio('sappia')">🔊</button></td></tr>
+        <tr><td><strong>dire</strong></td><td><strong>dica</strong> <button class="audio-link" onclick="playAudio('dica')">🔊</button></td><td><strong>venire</strong></td><td><strong>venga</strong> <button class="audio-link" onclick="playAudio('venga')">🔊</button></td></tr>
+    </table>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. Buongiorno dottore, non mi sento bene. <button class="audio-link" onclick="playAudio('Buongiorno dottore, non mi sento bene.')">🔊</button></td><td><span class="ipa">/bwɔnˈdʒor.no dotˈto.re non mi ˈsɛn.to ˈbɛ.ne/</span><br><span class="pronuncia-guia">(Buon-DJÓR-no dot-TÔ-re, non mi SÊN-to BÉ-ne)</span></td><td>Bom dia, doutor, não me sinto bem.</td></tr>
+    <tr><td>2. Mi dica, quali sono i sintomi? <button class="audio-link" onclick="playAudio('Mi dica, quali sono i sintomi?')">🔊</button></td><td><span class="ipa">/mi ˈdi.ka ˈkwa.li ˈso.no i ˈsin.to.mi/</span><br><span class="pronuncia-guia">(Mi DÍ-ca, QUÁ-li SÔ-no i SÍN-to-mi?)</span></td><td>Diga-me, quais são os sintomas?</td></tr>
+    <tr><td>3. Ho mal di testa e un po' di tosse. <button class="audio-link" onclick="playAudio('Ho mal di testa e un po\' di tosse.')">🔊</button></td><td><span class="ipa">/ɔ mal di ˈtɛ.sta e um pɔ di ˈtos.se/</span><br><span class="pronuncia-guia">(Ó mal di TÉS-ta e um pó di TÓS-se)</span></td><td>Estou com dor de cabeça e um pouco de tosse.</td></tr>
+    <tr><td>4. Ha la febbre? <button class="audio-link" onclick="playAudio('Ha la febbre?')">🔊</button></td><td><span class="ipa">/a la ˈfɛb.bre/</span><br><span class="pronuncia-guia">(Á la FÉB-bre?)</span></td><td>A senhora está com febre?</td></tr>
+    <tr><td>5. Sì, ho trentotto e mezzo. <button class="audio-link" onclick="playAudio('Sì, ho trentotto e mezzo.')">🔊</button></td><td><span class="ipa">/ˈsi ɔ trenˈtɔt.to e ˈmɛd.dzo/</span><br><span class="pronuncia-guia">(Sì, ó tren-TÓT-to e MÉ-dzo)</span></td><td>Sim, estou com trinta e oito e meio.</td></tr>
+    <tr><td>6. Si sieda sul lettino, per favore. <button class="audio-link" onclick="playAudio('Si sieda sul lettino, per favore.')">🔊</button></td><td><span class="ipa">/si ˈsjɛ.da sul letˈti.no per faˈvo.re/</span><br><span class="pronuncia-guia">(Si SIÉ-da sul let-TÍ-no, per fa-VÔ-re)</span></td><td>Sente-se na maca, por favor.</td></tr>
+    <tr><td>7. Adesso La visito. Faccia un respiro profondo. <button class="audio-link" onclick="playAudio('Adesso La visito. Faccia un respiro profondo.')">🔊</button></td><td><span class="ipa">/aˈdɛs.so la ˈvi.zi.to ˈfat.tʃa un reˈspi.ro proˈfon.do/</span><br><span class="pronuncia-guia">(A-DÉS-so La VÍ-zi-to. FÁ-tcha un res-PÍ-ro pro-FÔN-do)</span></td><td>Agora vou examiná-la. Respire fundo.</td></tr>
+    <tr><td>8. Apra la bocca e dica "aaa". <button class="audio-link" onclick="playAudio('Apra la bocca e dica aaa')">🔊</button></td><td><span class="ipa">/ˈa.pra la ˈbok.ka e ˈdi.ka aː/</span><br><span class="pronuncia-guia">(Á-pra la BÓK-ka e DÍ-ca "aaa")</span></td><td>Abra a boca e diga "aaa".</td></tr>
+    <tr><td>9. La gola è molto rossa. <button class="audio-link" onclick="playAudio('La gola è molto rossa.')">🔊</button></td><td><span class="ipa">/la ˈɡo.la ɛ ˈmol.to ˈros.sa/</span><br><span class="pronuncia-guia">(La GÔ-la é MÓL-to RÓS-sa)</span></td><td>A garganta está muito vermelha.</td></tr>
+    <tr><td>10. È solo un brutto raffreddore. <button class="audio-link" onclick="playAudio('È solo un brutto raffreddore.')">🔊</button></td><td><span class="ipa">/ɛ ˈso.lo um ˈbrut.to raf.fredˈdo.re/</span><br><span class="pronuncia-guia">(É SÔ-lo um BRÚT-to raf-fred-DÔ-re)</span></td><td>É apenas um resfriado forte.</td></tr>
+    <tr><td>11. Le scrivo una ricetta per uno sciroppo. <button class="audio-link" onclick="playAudio('Le scrivo una ricetta per uno sciroppo.')">🔊</button></td><td><span class="ipa">/le ˈskri.vo ˈu.na riˈtʃɛt.ta per ˈu.no ʃiˈrɔp.po/</span><br><span class="pronuncia-guia">(Le SCRÍ-vo Ú-na ri-TCHÉT-ta per Ú-no shi-RÓP-po)</span></td><td>Vou escrever para a senhora uma receita para um xarope.</td></tr>
+    <tr><td>12. Prenda questa pastiglia due volte al giorno. <button class="audio-link" onclick="playAudio('Prenda questa pastiglia due volte al giorno.')">🔊</button></td><td><span class="ipa">/ˈprɛn.da ˈkwe.sta paˈstiʎ.ʎa ˈdu.e ˈvɔl.te al ˈdʒor.no/</span><br><span class="pronuncia-guia">(PRÊN-da QUÊS-ta pa-STÍ-lha DÚ-e VÓL-te al DJÓR-no)</span></td><td>Tome este comprimido duas vezes ao dia.</td></tr>
+    <tr><td>13. E stia a riposo per un paio di giorni. <button class="audio-link" onclick="playAudio('E stia a riposo per un paio di giorni.')">🔊</button></td><td><span class="ipa">/e ˈsti.a a riˈpɔ.zo per um ˈpa.jo di ˈdʒor.ni/</span><br><span class="pronuncia-guia">(E STÍ-a a ri-PÓ-zo per um PÁ-io di DJÓR-ni)</span></td><td>E fique de repouso por uns dois dias.</td></tr>
+    <tr><td>14. Non prenda freddo. <button class="audio-link" onclick="playAudio('Non prenda freddo.')">🔊</button></td><td><span class="ipa">/non ˈprɛn.da ˈfred.do/</span><br><span class="pronuncia-guia">(Non PRÊN-da FRÉD-do)</span></td><td>Não pegue friagem.</td></tr>
+    <tr><td>15. Se non migliora, mi telefoni. <button class="audio-link" onclick="playAudio('Se non migliora, mi telefoni.')">🔊</button></td><td><span class="ipa">/se non miʎˈʎo.ra mi teˈlɛ.fo.ni/</span><br><span class="pronuncia-guia">(Se non mi-LHIÔ-ra, mi te-LÉ-fo-ni)</span></td><td>Se não melhorar, me telefone.</td></tr>
+    <tr><td>16. Ho un forte dolore alla schiena. <button class="audio-link" onclick="playAudio('Ho un forte dolore alla schiena.')">🔊</button></td><td><span class="ipa">/ɔ un ˈfɔr.te doˈlo.re ˈal.la ˈskjɛ.na/</span><br><span class="pronuncia-guia">(Ó un FÓR-te do-LÔ-re ÁL-la SKIÉ-na)</span></td><td>Estou com uma forte dor nas costas.</td></tr>
+    <tr><td>17. Mi fa male il ginocchio quando cammino. <button class="audio-link" onclick="playAudio('Mi fa male il ginocchio quando cammino.')">🔊</button></td><td><span class="ipa">/mi fa ˈma.le il dʒiˈnɔk.kjo ˈkwan.do kamˈmi.no/</span><br><span class="pronuncia-guia">(Mi fa MÁ-le il dji-NÓK-kio QUÁN-do cam-MÍ-no)</span></td><td>Meu joelho dói quando eu ando.</td></tr>
+    <tr><td>18. Da quanto tempo ha questo dolore? <button class="audio-link" onclick="playAudio('Da quanto tempo ha questo dolore?')">🔊</button></td><td><span class="ipa">/da ˈkwan.to ˈtɛm.po a ˈkwe.sto doˈlo.re/</span><br><span class="pronuncia-guia">(Da QUÁN-to TÊM-po á QUÊS-to do-LÔ-re?)</span></td><td>Há quanto tempo o senhor está com esta dor?</td></tr>
+    <tr><td>19. Da un paio di giorni. <button class="audio-link" onclick="playAudio('Da un paio di giorni.')">🔊</button></td><td><span class="ipa">/da um ˈpa.jo di ˈdʒor.ni/</span><br><span class="pronuncia-guia">(Da um PÁ-io di DJÓR-ni)</span></td><td>Há uns dois dias.</td></tr>
+    <tr><td>20. Si spogli e si metta qui. <button class="audio-link" onclick="playAudio('Si spogli e si metta qui.')">🔊</button></td><td><span class="ipa">/si ˈspɔʎ.ʎi e si ˈmet.ta kwi/</span><br><span class="pronuncia-guia">(Si SPÓ-lhi e si MÉT-ta cuí)</span></td><td>Tire a roupa e deite-se aqui.</td></tr>
+    <tr><td>21. Vada in farmacia a prendere questa medicina. <button class="audio-link" onclick="playAudio('Vada in farmacia a prendere questa medicina.')">🔊</button></td><td><span class="ipa">/ˈva.da in far.maˈtʃi.a a ˈprɛn.de.re ˈkwe.sta me.diˈtʃi.na/</span><br><span class="pronuncia-guia">(VÁ-da in far-ma-TCHÍ-a a PRÊN-de-re QUÊS-ta me-di-TCHÍ-na)</span></td><td>Vá à farmácia pegar este remédio.</td></tr>
+    <tr><td>22. Abbia pazienza, guarirà presto. <button class="audio-link" onclick="playAudio('Abbia pazienza, guarirà presto.')">🔊</button></td><td><span class="ipa">/ˈab.bja patˈtsjɛn.tsa ɡwa.riˈra ˈprɛ.sto/</span><br><span class="pronuncia-guia">(ÁB-bia pa-TSIÊN-tsa, gua-ri-RÁ PRÉS-to)</span></td><td>Tenha paciência, o senhor vai sarar logo.</td></tr>
+    <tr><td>23. Non abbia paura, non fa male. <button class="audio-link" onclick="playAudio('Non abbia paura, non fa male.')">🔊</button></td><td><span class="ipa">/non ˈab.bja paˈu.ra non fa ˈma.le/</span><br><span class="pronuncia-guia">(Non ÁB-bia pa-Ú-ra, non fa MÁ-le)</span></td><td>Não tenha medo, não dói.</td></tr>
+    <tr><td>24. Dottore, posso fare sport? <button class="audio-link" onclick="playAudio('Dottore, posso fare sport?')">🔊</button></td><td><span class="ipa">/dotˈto.re ˈpɔs.so ˈfa.re ˈspɔrt/</span><br><span class="pronuncia-guia">(Dot-TÔ-re, PÓS-so FÁ-re spórt?)</span></td><td>Doutor, posso praticar esportes?</td></tr>
+    <tr><td>25. No, non faccia sforzi per una settimana. <button class="audio-link" onclick="playAudio('No, non faccia sforzi per una settimana.')">🔊</button></td><td><span class="ipa">/ˈnɔ non ˈfat.tʃa ˈsfɔr.tsi per ˈu.na set.tiˈma.na/</span><br><span class="pronuncia-guia">(Nó, non FÁ-tcha SFÓR-tsi per Ú-na set-ti-MÁ-na)</span></td><td>Não, não faça esforços por uma semana.</td></tr>
+    <tr><td>26. Ho bisogno di un certificato medico per il lavoro. <button class="audio-link" onclick="playAudio('Ho bisogno di un certificato medico per il lavoro.')">🔊</button></td><td><span class="ipa">/ɔ biˈzoɲ.ɲo di un tʃer.ti.fiˈka.to ˈmɛ.di.ko per il laˈvo.ro/</span><br><span class="pronuncia-guia">(Ó bi-ZÔ-nho di un tcher-ti-fi-CÁ-to MÉ-di-co per il la-VÔ-ro)</span></td><td>Preciso de um atestado médico para o trabalho.</td></tr>
+    <tr><td>27. Certo, glielo preparo subito. <button class="audio-link" onclick="playAudio('Certo, glielo preparo subito.')">🔊</button></td><td><span class="ipa">/ˈtʃɛr.to ˈʎɛ.lo preˈpa.ro ˈsu.bi.to/</span><br><span class="pronuncia-guia">(TCHÉR-to, LHÉ-lo pre-PÁ-ro SÚ-bi-to)</span></td><td>Claro, o preparo para o senhor imediatamente.</td></tr>
+    <tr><td>28. Mio figlio ha vomitato tutta la notte. <button class="audio-link" onclick="playAudio('Mio figlio ha vomitato tutta la notte.')">🔊</button></td><td><span class="ipa">/ˈmi.o ˈfiʎ.ʎo a vo.miˈta.to ˈtut.ta la ˈnɔt.te/</span><br><span class="pronuncia-guia">(MÍ-o FÍ-lho á vo-mi-TÁ-to TÚT-ta la NÓT-te)</span></td><td>Meu filho vomitou a noite toda.</td></tr>
+    <tr><td>29. Forse ha mangiato qualcosa che gli ha fatto male. <button class="audio-link" onclick="playAudio('Forse ha mangiato qualcosa che gli ha fatto male.')">🔊</button></td><td><span class="ipa">/ˈfor.se a manˈdʒa.to kwalˈkɔ.za ke ʎi a ˈfat.to ˈma.le/</span><br><span class="pronuncia-guia">(FÓR-se á man-DJÁ-to qual-CÓ-za ke lhi á FÁT-to MÁ-le)</span></td><td>Talvez ele comeu algo que lhe fez mal.</td></tr>
+    <tr><td>30. Dia al bambino molta acqua. <button class="audio-link" onclick="playAudio('Dia al bambino molta acqua.')">🔊</button></td><td><span class="ipa">/ˈdi.a al bamˈbi.no ˈmol.ta ˈak.kwa/</span><br><span class="pronuncia-guia">(DÍ-a al bam-BÍ-no MÓL-ta ÁK-qua)</span></td><td>Dê ao menino muita água.</td></tr>
+    <tr><td>31. Ho un'allergia al polline. <button class="audio-link" onclick="playAudio('Ho un\'allergia al polline.')">🔊</button></td><td><span class="ipa">/ɔ u.nal.lerˈdʒi.a al ˈpɔl.li.ne/</span><br><span class="pronuncia-guia">(Ó u-nal-ler-DJÍ-a al PÓL-li-ne)</span></td><td>Tenho alergia a pólen.</td></tr>
+    <tr><td>32. Starnutisco in continuazione. <button class="audio-link" onclick="playAudio('Starnutisco in continuazione.')">🔊</button></td><td><span class="ipa">/star.nuˈti.sko in kon.ti.nwatˈtsjo.ne/</span><br><span class="pronuncia-guia">(Star-nu-TÍS-co in con-ti-nua-TSIÔ-ne)</span></td><td>Eu espirro continuamente.</td></tr>
+    <tr><td>33. Mi dica, che farmaco posso prendere? <button class="audio-link" onclick="playAudio('Mi dica, che farmaco posso prendere?')">🔊</button></td><td><span class="ipa">/mi ˈdi.ka ke ˈfar.ma.ko ˈpɔs.so ˈprɛn.de.re/</span><br><span class="pronuncia-guia">(Mi DÍ-ca, ke FÁR-ma-co PÓS-so PRÊN-de-re?)</span></td><td>Diga-me, que remédio posso tomar?</td></tr>
+    <tr><td>34. Ho bisogno di un appuntamento urgente. <button class="audio-link" onclick="playAudio('Ho bisogno di un appuntamento urgente.')">🔊</button></td><td><span class="ipa">/ɔ biˈzoɲ.ɲo di un ap.pun.taˈmen.to urˈdʒɛn.te/</span><br><span class="pronuncia-guia">(Ó bi-ZÔ-nho di un ap-pun-ta-MÊN-to ur-DJÊN-te)</span></td><td>Preciso de uma consulta urgente.</td></tr>
+    <tr><td>35. Venga domani mattina alle nove. <button class="audio-link" onclick="playAudio('Venga domani mattina alle nove.')">🔊</button></td><td><span class="ipa">/ˈvɛŋ.ɡa doˈma.ni matˈti.na ˈal.le ˈnɔ.ve/</span><br><span class="pronuncia-guia">(VÊN-ga do-MÁ-ni mat-TÍ-na ÁL-le NÓ-ve)</span></td><td>Venha amanhã de manhã às nove.</td></tr>
+    <tr><td>36. Si accomodi in sala d'attesa. <button class="audio-link" onclick="playAudio('Si accomodi in sala d\'attesa.')">🔊</button></td><td><span class="ipa">/si akˈkɔ.mo.di in ˈsa.la datˈte.za/</span><br><span class="pronuncia-guia">(Si ak-KÓ-mo-di in SÁ-la dat-TÊ-za)</span></td><td>Acomode-se na sala de espera.</td></tr>
+    <tr><td>37. Mi fa male un dente. Devo andare dal dentista. <button class="audio-link" onclick="playAudio('Mi fa male un dente. Devo andare dal dentista.')">🔊</button></td><td><span class="ipa">/mi fa ˈma.le un ˈdɛn.te ˈde.vo anˈda.re dal denˈti.sta/</span><br><span class="pronuncia-guia">(Mi fa MÁ-le un DÊN-te. DÊ-vo an-DÁ-re dal den-TÍS-ta)</span></td><td>Estou com dor de dente. Tenho que ir ao dentista.</td></tr>
+    <tr><td>38. Non si preoccupi, non è niente di grave. <button class="audio-link" onclick="playAudio('Non si preoccupi, non è niente di grave.')">🔊</button></td><td><span class="ipa">/non si preˈɔk.ku.pi non ɛ ˈnjɛn.te di ˈɡra.ve/</span><br><span class="pronuncia-guia">(Non si pre-ÓK-ku-pi, non é NIÊN-te di GRÁ-ve)</span></td><td>Não se preocupe, não é nada grave.</td></tr>
+    <tr><td>39. Sia tranquillo, la aiuteremo. <button class="audio-link" onclick="playAudio('Sia tranquillo, la aiuteremo.')">🔊</button></td><td><span class="ipa">/ˈsi.a tranˈkwil.lo la a.ju.teˈre.mo/</span><br><span class="pronuncia-guia">(SÍ-a tran-QUÍL-lo, la a-iu-te-RÊ-mo)</span></td><td>Fique tranquilo, nós o ajudaremos.</td></tr>
+    <tr><td>40. Chiami un'ambulanza, per favore! <button class="audio-link" onclick="playAudio('Chiami un\'ambulanza, per favore!')">🔊</button></td><td><span class="ipa">/ˈkja.mi u.nam.buˈlan.tsa per faˈvo.re/</span><br><span class="pronuncia-guia">(QUIÁ-mi u-nam-bu-LÁN-tsa, per fa-VÔ-re!)</span></td><td>Chame uma ambulância, por favor!</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: Il Medico di Base</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+In Italia, il sistema sanitario nazionale (SSN) si basa su una figura centrale: il "medico di base" o "medico di famiglia". Ogni cittadino residente ha il diritto di scegliere il proprio medico di base. Questo dottore non è uno specialista, ma un medico generico che ti segue per tutta la vita. È il primo punto di contatto per qualsiasi problema di salute non urgente. Se hai la febbre, l'influenza o un dolore, telefoni al tuo medico di base e fissi un appuntamento nel suo ambulatorio. Lui ti visita, ti dà consigli e, se necessario, ti scrive una ricetta per le medicine. Se pensa che tu abbia bisogno di una visita specialistica (per esempio, da un cardiologo o un dermatologo), è sempre il medico di base che ti scrive l'impegnativa, cioè la richiesta ufficiale. Questo sistema garantisce a tutti un'assistenza continua e un professionista che conosce bene la storia clinica di ogni suo paziente.
+</p>
+<p><strong>Pergunta:</strong> Qual é o papel principal do "medico di base" no sistema de saúde italiano?</p>
+<ol type="A">
+  <li>È un chirurgo che opera solo negli ospedali più grandi.</li>
+  <li>È il primo punto di contatto per problemi di salute non urgenti e indirizza i pazienti agli specialisti se necessario.</li>
+  <li>È un medico che visita solo i bambini e gli adolescenti.</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Transforme o conselho em imperativo formal (Lei): "Dovrebbe bere molta acqua." -> _________ molta acqua!</li>
+    <li>Transforme o comando em negativo: "Prenda questa medicina." -> _________ questa medicina.</li>
+    <li>Complete com a forma irregular do imperativo (Lei): "(Essere) _________ paziente, per favore."</li>
+    <li>Traduza para o italiano: "Doutor, diga-me o que devo fazer."</li>
+    <li>Transforme o comando em imperativo formal (Lei): "Devi compilare questo modulo." -> _________ questo modulo.</li>
+    <li>Complete com a forma irregular do imperativo (Lei): "Se ha un problema, (dire) _________ pure a me."</li>
+    <li>Traduza para o italiano: "Não se preocupe, senhora."</li>
+    <li>Transforme o comando em imperativo formal (Lei): "Devi stare a riposo." -> _________ a riposo.</li>
+    <li>Complete com a forma irregular do imperativo (Lei): "(Andare) _________ in farmacia."</li>
+    <li>Traduza para o italiano: "Abra a boca, por favor."</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: As Letras "Gêmeas" T e D</h4>
+  <p>Assim como P/B, a diferença entre T e D em italiano está na vibração das cordas vocais. Ser preciso é importante para não confundir palavras.</p>
+  <ul>
+    <li><strong>T (Surda / "Sorda"):</strong> O som é "seco", produzido sem vibração. A língua toca a parte de trás dos dentes superiores e solta um pequeno sopro de ar. Pense em palavras como <strong>t</strong>es<strong>t</strong>a, do<strong>tt</strong>ore, den<strong>t</strong>is<strong>t</strong>a.</li>
+    <li><strong>D (Sonora):</strong> O som é produzido com vibração das cordas vocais. A posição da língua é a mesma, mas a garganta vibra. Pense em palavras como <strong>d</strong>olore, <strong>d</strong>ente, me<strong>d</strong>ico.</li>
+  </ul>
+   <p>A diferença é crucial em pares de palavras como `tardi` (tarde) e `dardi` (dardos). Pratique dizer as duas em sequência para sentir a diferença na sua garganta.</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>La Farmacia, un Punto di Riferimento</h4>
+  <p>A farmácia na Itália é muito mais do que um simples lugar para comprar remédios. É um verdadeiro ponto de referência para a saúde no bairro. Reconhecível pela cruz verde (acesa quando está aberta), a farmácia é onde os italianos vão para um primeiro conselho. Os farmacêuticos (<em>i farmacisti</em>) são profissionais de saúde altamente qualificados e respeitados. Antes de ir ao médico por um problema menor, como um resfriado ou uma dor de cabeça, é muito comum pedir um conselho ao farmacêutico, que pode recomendar um remédio de venda livre ou sugerir uma consulta médica se o sintoma parecer mais sério. Eles também aplicam vacinas, medem a pressão e oferecem uma vasta gama de produtos de bem-estar.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>O vocabulário do <strong>corpo humano e da saúde</strong> é essencial para situações de necessidade.</li>
+  <li>O <strong>Imperativo Formal (Lei)</strong> é usado para dar instruções de forma educada a desconhecidos ou figuras de autoridade.</li>
+  <li><strong>Formação:</strong> Verbos em -ARE usam a terminação <strong>-i</strong>; verbos em -ERE e -IRE usam a terminação <strong>-a</strong>.</li>
+  <li>A forma <strong>negativa</strong> é: <strong>Non + forma afirmativa</strong> (ex: <em>Non prenda</em>).</li>
+  <li>Verbos essenciais como <em>essere, avere, andare, dire, fare</em> são irregulares.</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Imagine que você é o médico. Escreva 3 conselhos/instruções para um paciente que tem tosse e febre. Use o Imperativo Formal em todas as frases. Exemplo: <em>"Allora, Signora Rossi, prima di tutto, stia a casa e si riposi..."</em>. <em>In bocca al lupo!</em></p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>B</strong> (È il primo punto di contatto per problemi di salute non urgenti e indirizza i pazienti agli specialisti se necessario.)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>Beva</li>
+    <li>Non prenda</li>
+    <li>Sia</li>
+    <li>Dottore, mi dica cosa devo fare.</li>
+    <li>Compili</li>
+    <li>dica</li>
+    <li>Non si preoccupi, signora.</li>
+    <li>Stia</li>
+    <li>Vada</li>
+    <li>Apra la bocca, per favore.</li>
+  </ol>
+</div>
+
+<script>
+    function playAudio(text) {
+        if ('speechSynthesis' in window) {
+            // Cancelar qualquer áudio que esteja tocando
+            window.speechSynthesis.cancel();
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'it-IT'; // Define o idioma para Italiano
+            utterance.rate = 0.9; // Velocidade um pouco mais lenta para melhor compreensão
+            
+            window.speechSynthesis.speak(utterance);
+        } else {
+            alert("Desculpe, seu navegador não suporta a funcionalidade de áudio nativa.");
+        }
+    }
+</script>
+
+</body>
+</html>
